@@ -1,0 +1,63 @@
+.request-list__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+}
+
+.request-list__header h2 {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-gray-900);
+}
+
+.request-list__loading {
+    text-align: center;
+    color: var(--color-gray-500);
+    padding: var(--space-8);
+}
+
+.request-list__empty {
+    text-align: center;
+    color: var(--color-gray-500);
+    padding: var(--space-10);
+}
+
+.request-list__actions {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.btn--sm {
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--font-size-xs);
+}
+
+/* Urgency badges */
+.urgency-badge {
+    display: inline-block;
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.urgency-badge--low { background: #F3F4F6; color: #4B5563; }
+.urgency-badge--medium { background: #DBEAFE; color: #1E40AF; }
+.urgency-badge--high { background: #FEF3C7; color: #92400E; }
+.urgency-badge--critical { background: #FEE2E2; color: #991B1B; }
+
+/* Pagination */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+}
+
+.pagination__info {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+}

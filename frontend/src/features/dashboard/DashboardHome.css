@@ -1,0 +1,78 @@
+.dashboard-home h2 {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    margin-bottom: var(--space-6);
+    color: var(--color-gray-900);
+}
+
+.dashboard-home__greeting {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    margin-bottom: var(--space-6);
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.stat-card {
+    padding: var(--space-5);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--stat-accent, var(--color-primary));
+}
+
+.stat-card__value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--stat-accent, var(--color-primary));
+    display: block;
+    margin-bottom: var(--space-1);
+}
+
+.stat-card__label {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    font-weight: 500;
+}
+
+/* Accent variations */
+.stat-card--blue { --stat-accent: #3B82F6; }
+.stat-card--green { --stat-accent: #059669; }
+.stat-card--amber { --stat-accent: #D97706; }
+.stat-card--red { --stat-accent: #DC2626; }
+.stat-card--purple { --stat-accent: #7C3AED; }
+.stat-card--teal { --stat-accent: #0891B2; }
+
+/* Recent Table */
+.dashboard-section {
+    margin-bottom: var(--space-8);
+}
+
+.dashboard-section h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--space-4);
+    color: var(--color-gray-800);
+}
+
+/* Quick actions */
+.dashboard-actions {
+    display: flex;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+}

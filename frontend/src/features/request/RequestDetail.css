@@ -1,0 +1,106 @@
+.request-detail__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-6);
+}
+
+.request-detail__header h2 {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+}
+
+.request-detail__actions {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.request-detail__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.request-detail__purpose {
+    margin-bottom: var(--space-6);
+}
+
+.request-detail__purpose h3 {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-gray-500);
+    margin-bottom: var(--space-2);
+    margin-top: var(--space-4);
+}
+
+.request-detail__purpose h3:first-child {
+    margin-top: 0;
+}
+
+.request-detail__purpose p {
+    color: var(--color-gray-700);
+    line-height: 1.6;
+}
+
+/* Audit Timeline */
+.audit-timeline {
+    margin-top: var(--space-6);
+}
+
+.audit-timeline h3 {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    margin-bottom: var(--space-4);
+}
+
+.audit-timeline__list {
+    border-left: 2px solid var(--color-gray-200);
+    padding-left: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.audit-timeline__item {
+    position: relative;
+}
+
+.audit-timeline__dot {
+    position: absolute;
+    left: calc(-1 * var(--space-6) - 5px);
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    border: 2px solid var(--color-white);
+}
+
+.audit-timeline__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.audit-timeline__content strong {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-900);
+}
+
+.audit-timeline__action {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-600);
+}
+
+.audit-timeline__comment {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    font-style: italic;
+}
+
+.audit-timeline__content time {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-400);
+}
